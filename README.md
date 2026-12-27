@@ -48,7 +48,7 @@ I like building things that actually work, sharing what I learn, and turning exp
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZallaxDev/emerald-3ds"><img src="https://i.postimg.cc/h42VQzvT/10-10-26-18-38-57-898.png" width="100%" alt="Emerald 3DS gameplay across the two Nintendo 3DS screens"></a>
+      <p align="center"><a href="https://github.com/ZallaxDev/emerald-3ds"><img src="https://i.postimg.cc/XJRQB9cc/logo2.png" height="100" alt="Emerald 3DS logo"></a></p>
       <h3><a href="https://github.com/ZallaxDev/emerald-3ds">Emerald 3DS</a></h3>
       <p>Native Nintendo 3DS homebrew with a dual-screen interface, voxel overworld and stereoscopic 3D. A personal experiment that grew into an international open-source community.</p>
       <a href="https://github.com/ZallaxDev/emerald-3ds/stargazers"><img src="https://img.shields.io/github/stars/ZallaxDev/emerald-3ds?style=flat-square&color=168b67&label=Stars" alt="GitHub stars"></a>
@@ -56,7 +56,7 @@ I like building things that actually work, sharing what I learn, and turning exp
       <p><a href="https://emerald-3ds.com/">Website &amp; builder</a> · <a href="https://github.com/ZallaxDev/emerald-3ds">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ZallaxDev/new-pokepinball"><img src="https://raw.githubusercontent.com/ZallaxDev/new-pokepinball/main/docs/images/ruby.jpg" width="100%" alt="New Poké Pinball game with its 3D Ruby table"></a>
+      <p align="center"><a href="https://github.com/ZallaxDev/new-pokepinball"><img src="https://raw.githubusercontent.com/ZallaxDev/new-pokepinball/main/assets/logo/full-logo.png" height="100" alt="New Poké Pinball logo"></a></p>
       <h3><a href="https://github.com/ZallaxDev/new-pokepinball">New Poké Pinball</a></h3>
       <p>A cross-platform fan project reimagining classic Pokémon Pinball in 3D while preserving its original gameplay. Available for PC, Android and Nintendo Switch.</p>
       <a href="https://github.com/ZallaxDev/new-pokepinball/stargazers"><img src="https://img.shields.io/github/stars/ZallaxDev/new-pokepinball?style=flat-square&color=168b67&label=Stars" alt="GitHub stars"></a>
