@@ -28,10 +28,7 @@ I like building things that actually work, sharing what I learn, and turning exp
   <tr>
     <td align="center" width="35%">
       <a href="https://github.com/iaiaoh-ai">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iaiaoh-ai/.github/main/profile/logo-oscuro.png">
-          <img src="https://raw.githubusercontent.com/iaiaoh-ai/.github/main/profile/logo-claro.png" width="260" alt="IAIAOH!">
-        </picture>
+        <img src="https://raw.githubusercontent.com/iaiaoh-ai/.github/main/profile/logo-oscuro.png" width="260" alt="IAIAOH!">
       </a>
     </td>
     <td>
