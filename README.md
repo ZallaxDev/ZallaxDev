@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/zallax-banner.svg" width="100%" alt="Daniel Cazalla — ZallaxDev. Software engineer, co-founder and open-source creator.">
+  <img src="./assets/zallax-banner-clean.svg" width="100%" alt="Daniel Cazalla — ZallaxDev. Software engineer, co-founder and open-source creator.">
 
   <a href="https://github.com/iaiaoh-ai"><img alt="IAIAOH! — Co-founder" src="https://img.shields.io/badge/IAIAOH!-Co--founder-66ffcc?style=for-the-badge&labelColor=111827&logoColor=white"></a>
   <a href="https://x.com/DustZallax"><img alt="X — @DustZallax" src="https://img.shields.io/badge/@DustZallax-111827?style=for-the-badge&logo=x&logoColor=white"></a>
